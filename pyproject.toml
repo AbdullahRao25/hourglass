@@ -1,0 +1,18 @@
+[project]
+name = "team-hours-reporter"
+version = "0.1.0"
+description = "Turns weekly team hours submissions into an Excel report. Offline, rule-based."
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-q"
+
+[tool.coverage.run]
+source = ["team_hours"]
+branch = true
+
+[tool.coverage.report]
+show_missing = true
+skip_covered = true
